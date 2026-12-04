@@ -903,7 +903,7 @@
         "name": "Tapmad 1",
         "logo": "https://i.supaimg.com/0dc91d95-6d6b-41a8-a93f-88628861dd2f/6daeb914-116d-4d8d-aa7e-e1dc3a3ab429.png",
         "group": "Sports",
-        "url": "https://d8j84o343a5m2.cloudfront.net/live/testtapmad5/master.m3u8"
+        "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8|referer=https://tapmad.com/"
     },
     {
         "name": "Tapmad 2",
