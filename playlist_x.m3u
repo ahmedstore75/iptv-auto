@@ -1,11 +1,9 @@
 #EXTM3U
-# 📊 Total Channels: 238
+# 📊 Total Channels: 237
 # 📦 Complete Playlist with Original Groups & Cleaned Names
-# ⏰ Updated time: 2026-12-11 02:27:30
+# ⏰ Updated time: 2026-12-11 16:43:42
 #EXTINF:-1 tvg-id="MUSICBANGLA" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/Music_Bangla_new.jpeg" group-title="Bangla",MUSIC BANGLA
-http://live.matribhumitv.com/music-bangla/index.m3u8
-#EXTINF:-1 tvg-id="deshitv.bd" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/My%20TV.svg.png" group-title="Bangla",MY TV
-https://mytvbangla.com/0.m3u8
+https://previewsecgire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/pr_delay_ire_sd/dhoom/master/chunklist.m3u8
 #EXTINF:-1 tvg-id="MAASRANGA.bd" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/a/a3/Maasranga_TV_HD_logo.png" group-title="Bangla",MAASRANGA HD
 http://mtv.sunplex.live/MAASRANGA-TV/index.m3u8
 #EXTINF:-1 tvg-id="f27de012-0785-4152-892a-014a497e234e" tvg-logo="https://s3.aynaott.com/storage/4380e37cf05dc85035434fe0e395974d" group-title="Sports",Unite8 Sports 1
