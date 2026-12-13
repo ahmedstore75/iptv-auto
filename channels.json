@@ -3,7 +3,7 @@
         "name": "Live Cricket",
         "logo": "https://i.ibb.co.com/rMBV1xX/images.jpg",
         "group": "Sports",
-        "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9"
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8"
     },
     {
         "name": "Zee Bangla Cinema",
@@ -949,6 +949,12 @@
     },
     {
         "name": "Tapmad 9",
+        "logo": "https://i.supaimg.com/0dc91d95-6d6b-41a8-a93f-88628861dd2f/6daeb914-116d-4d8d-aa7e-e1dc3a3ab429.png",
+        "group": "Sports",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+    },
+    {
+        "name": "Tapmad 10",
         "logo": "https://i.supaimg.com/0dc91d95-6d6b-41a8-a93f-88628861dd2f/6daeb914-116d-4d8d-aa7e-e1dc3a3ab429.png",
         "group": "Sports",
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
