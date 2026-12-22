@@ -1386,28 +1386,22 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
     },
     {
-        "name": "Ten Cricket",
-        "logo": "https://i.postimg.cc/0yzwt46Q/20241126-220214.png",
-        "group": "Sports",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-    },
-    {
         "name": "Willow Sports",
         "logo": "https://i.postimg.cc/HntSg3xw/20240823_024624.png",
         "group": "Sports",
-        "url": "https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8"
+        "url": "https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8"
     },
     {
         "name": "Willow Sports 2",
         "logo": "https://i.postimg.cc/HntSg3xw/20240823_024624.png",
         "group": "Sports",
-        "url": "https://tvsen7.aynaott.com/sdruntsdryn/index.m3u8"
+        "url": "https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8"
     },
     {
         "name": "Willow TV 3",
         "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
         "group": "Sports",
-        "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8"
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8"
     },
     {
         "name": "Star Sports 2",
@@ -1468,6 +1462,12 @@
         "logo": "https://i.postimg.cc/yNQfGnnb/RLr-MBlm.png",
         "group": "Sports",
         "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8?e=1784102515&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=67d5960a5b93b5cfcf562312b4627330"
+    },
+    {
+        "name": "Bein Sports 1",
+        "logo": "https://i.postimg.cc/441hHtgZ/20250120_193746.png",
+        "group": "Sports",
+        "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8"
     },
     {
         "name": "Bein Sports 2",
