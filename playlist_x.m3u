@@ -1,7 +1,7 @@
 #EXTM3U
 # 📊 Total Channels: 120
 # 📦 Complete Playlist with Original Groups & Cleaned Names
-# ⏰ Updated time: 2026-12-26 03:46:25
+# ⏰ Updated time: 2026-12-26 07:56:31
 #EXTINF:-1 tvg-id="01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWWR5RTejUpStuLCyt4VWu_C3uC4Y9bKAobg&s" group-title="all channels",CHANNEL 9
 http://tv.cloudcdn.me/live.ts?channelId=88&uid=8164&deviceMac=00:1A:79:17:D4:A1
 #EXTINF:-1 tvg-id="9XJalwa.in" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalwa.png" group-title="Backup",9X Jalwa
