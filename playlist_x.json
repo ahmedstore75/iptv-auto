@@ -1,5 +1,5 @@
 {
-    "updated_time": "2027-01-01 15:04:06",
+    "updated_time": "2027-01-01 23:50:32",
     "total_channels": 309,
     "channels": [
         {
@@ -2363,14 +2363,6 @@
             "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
         },
         {
-            "tvg_id": "162",
-            "tvg_logo": "",
-            "group_title": "Unknown",
-            "name": "RTV (720p)",
-            "kodiprop": {},
-            "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
-        },
-        {
             "tvg_id": "163",
             "tvg_logo": "",
             "group_title": "Unknown",
@@ -2403,20 +2395,12 @@
             "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
         },
         {
-            "tvg_id": "169",
+            "tvg_id": "166",
             "tvg_logo": "",
-            "group_title": "Sports",
-            "name": "MTRSPT",
+            "group_title": "India",
+            "name": "Sony TV HD",
             "kodiprop": {},
-            "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-        },
-        {
-            "tvg_id": "168",
-            "tvg_logo": "",
-            "group_title": "Sports",
-            "name": "Trace Sport",
-            "kodiprop": {},
-            "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+            "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
         },
         {
             "tvg_id": "167",
@@ -2427,12 +2411,12 @@
             "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
         },
         {
-            "tvg_id": "166",
+            "tvg_id": "169",
             "tvg_logo": "",
-            "group_title": "India",
-            "name": "Sony TV HD",
+            "group_title": "Sports",
+            "name": "MTRSPT",
             "kodiprop": {},
-            "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
+            "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
         },
         {
             "tvg_id": "HindiHits.in",
@@ -2451,12 +2435,12 @@
             "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
         },
         {
-            "tvg_id": "BhojpuriCinema.in",
+            "tvg_id": "168",
             "tvg_logo": "",
-            "group_title": "India",
-            "name": "Bhojpuri Cinema",
+            "group_title": "Sports",
+            "name": "Trace Sport",
             "kodiprop": {},
-            "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+            "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
         },
         {
             "tvg_id": "171",
@@ -2473,6 +2457,22 @@
             "name": "30A Music",
             "kodiprop": {},
             "url": "https://30a-tv.com/music.m3u8"
+        },
+        {
+            "tvg_id": "BhojpuriCinema.in",
+            "tvg_logo": "",
+            "group_title": "India",
+            "name": "Bhojpuri Cinema",
+            "kodiprop": {},
+            "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
+            "tvg_id": "172",
+            "tvg_logo": "",
+            "group_title": "Music",
+            "name": "TNT Music",
+            "kodiprop": {},
+            "url": "https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8"
         }
     ]
 }
