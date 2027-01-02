@@ -1,15 +1,7 @@
 {
-    "updated_time": "2027-01-02 05:02:40",
+    "updated_time": "2027-01-02 10:14:06",
     "total_channels": 310,
     "channels": [
-        {
-            "tvg_id": "187",
-            "tvg_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg",
-            "group_title": "Live Event",
-            "name": "Day 1 - 1 Jan 2027 [ENG] - United Cup 2027",
-            "kodiprop": {},
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798845879~acl=/*~id=88966120199090598896609467137611~hmac=1cdf23c47d7c8a09bffdf3fe0dedcedfc673e80c4e806ea03a623cd1fb073d49"
-        },
         {
             "tvg_id": "EkusheyTV.bd",
             "tvg_logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekushey-tv-d9479035b4.png",
@@ -2376,7 +2368,7 @@
             "group_title": "Unknown",
             "name": "Rajdhani TV (1080p)",
             "kodiprop": {},
-            "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+            "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
         },
         {
             "tvg_id": "163",
@@ -2384,7 +2376,15 @@
             "group_title": "Unknown",
             "name": "Source 2",
             "kodiprop": {},
-            "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+            "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+        },
+        {
+            "tvg_id": "164",
+            "tvg_logo": "",
+            "group_title": "Unknown",
+            "name": "Ekushey TV (480p)",
+            "kodiprop": {},
+            "url": "https://ekusheyserver.com/etvlivesn.m3u8"
         },
         {
             "tvg_id": "Sanandatv",
@@ -2411,20 +2411,20 @@
             "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
         },
         {
+            "tvg_id": "169",
+            "tvg_logo": "",
+            "group_title": "Sports",
+            "name": "MTRSPT",
+            "kodiprop": {},
+            "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
+        },
+        {
             "tvg_id": "166",
             "tvg_logo": "",
             "group_title": "India",
             "name": "Sony TV HD",
             "kodiprop": {},
             "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
-        },
-        {
-            "tvg_id": "168",
-            "tvg_logo": "",
-            "group_title": "Sports",
-            "name": "Trace Sport",
-            "kodiprop": {},
-            "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
         },
         {
             "tvg_id": "HindiHits.in",
@@ -2435,20 +2435,12 @@
             "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
         },
         {
-            "tvg_id": "169",
+            "tvg_id": "168",
             "tvg_logo": "",
             "group_title": "Sports",
-            "name": "MTRSPT",
+            "name": "Trace Sport",
             "kodiprop": {},
-            "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-        },
-        {
-            "tvg_id": "171",
-            "tvg_logo": "",
-            "group_title": "Radio",
-            "name": "Radio BBC",
-            "kodiprop": {},
-            "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
+            "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
         },
         {
             "tvg_id": "170",
@@ -2459,20 +2451,28 @@
             "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
         },
         {
-            "tvg_id": "custom.30amusic",
-            "tvg_logo": "",
-            "group_title": "Music",
-            "name": "30A Music",
-            "kodiprop": {},
-            "url": "https://30a-tv.com/music.m3u8"
-        },
-        {
             "tvg_id": "BhojpuriCinema.in",
             "tvg_logo": "",
             "group_title": "India",
             "name": "Bhojpuri Cinema",
             "kodiprop": {},
             "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
+            "tvg_id": "171",
+            "tvg_logo": "",
+            "group_title": "Radio",
+            "name": "Radio BBC",
+            "kodiprop": {},
+            "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
+        },
+        {
+            "tvg_id": "custom.30amusic",
+            "tvg_logo": "",
+            "group_title": "Music",
+            "name": "30A Music",
+            "kodiprop": {},
+            "url": "https://30a-tv.com/music.m3u8"
         },
         {
             "tvg_id": "172",
