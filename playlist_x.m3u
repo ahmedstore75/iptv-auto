@@ -1,7 +1,9 @@
 #EXTM3U
-# 📊 Total Channels: 310
+# 📊 Total Channels: 309
 # 📦 Complete Playlist with Original Groups & Cleaned Names
-# ⏰ Updated time: 2027-01-02 10:14:06
+# ⏰ Updated time: 2027-01-02 17:51:46
+#EXTINF:-1 tvg-id="198" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Live Event",Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893107~acl=/*~id=48153923442739995641795408303285~hmac=b9b7d64559f0727687d27cb22dbf1e2c74cd17265b1e282433a3c2f54a16b0fd
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekushey-tv-d9479035b4.png" group-title="Akash Go",Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 tvg-id="96" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/31/Deepto_TV_logo.png" group-title="Akash Go",Deepto TV
@@ -592,10 +594,6 @@ https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c
 https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=b75669e4aa0dd58c602b637ab66af304
 #EXTINF:-1 tvg-id="161" group-title="Unknown",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="163" group-title="Unknown",Rajdhani TV (1080p)
-https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
-#EXTINF:-1 tvg-id="163" group-title="Unknown",Source 2
-https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-id="164" group-title="Unknown",Ekushey TV (480p)
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-id="Sanandatv" group-title="Indian Bangla",Sananda TV
@@ -610,14 +608,14 @@ https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg0287
 http://premimum.online:80/live/jen12345/jen54321/98854.ts
 #EXTINF:-1 tvg-id="HindiHits.in" group-title="Music",Hindi Hits HD
 http://146.59.253.52:8080/hindihitshd/index.m3u8
-#EXTINF:-1 tvg-id="168" group-title="Sports",Trace Sport
-https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="170" group-title="Music",Music TV
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:-1 tvg-id="BhojpuriCinema.in" group-title="India",Bhojpuri Cinema
-https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="168" group-title="Sports",Trace Sport
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="171" group-title="Radio",Radio BBC
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8
+#EXTINF:-1 tvg-id="BhojpuriCinema.in" group-title="India",Bhojpuri Cinema
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.30amusic" group-title="Music",30A Music
 https://30a-tv.com/music.m3u8
 #EXTINF:-1 tvg-id="172" group-title="Music",TNT Music
